@@ -1,0 +1,147 @@
+/* ============================= */
+/* GLOBAL STYLE */
+/* ============================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f5132,#198754);
+    padding:20px;
+}
+
+/* ============================= */
+/* MAIN CARD */
+/* ============================= */
+.container{
+    width:100%;
+    max-width:600px;
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+.header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.header h1{
+    color:#198754;
+    font-size:28px;
+    margin-bottom:5px;
+}
+
+.header p{
+    color:#666;
+    font-size:14px;
+}
+
+/* ============================= */
+/* INPUT SECTION */
+/* ============================= */
+.input-box{
+    margin-bottom:20px;
+}
+
+.input-box input{
+    width:100%;
+    padding:12px 15px;
+    border-radius:10px;
+    border:2px solid #d1e7dd;
+    font-size:15px;
+    outline:none;
+    transition:0.3s ease;
+}
+
+.input-box input:focus{
+    border-color:#198754;
+    box-shadow:0 0 8px rgba(25,135,84,0.3);
+}
+
+/* ============================= */
+/* PRAYER LIST */
+/* ============================= */
+.prayer-list{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:15px;
+}
+
+.prayer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f0fdf4;
+    padding:15px 20px;
+    border-radius:12px;
+    border-left:6px solid #198754;
+    transition:0.3s ease;
+}
+
+.prayer:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.prayer h3{
+    color:#14532d;
+    font-size:18px;
+}
+
+.time{
+    font-weight:600;
+    color:#198754;
+    font-size:16px;
+}
+
+/* ============================= */
+/* SEHRI & AFTARI */
+/* ============================= */
+.ramadan{
+    margin-top:25px;
+    display:flex;
+    gap:15px;
+}
+
+.ramadan-card{
+    flex:1;
+    background:#198754;
+    color:white;
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.ramadan-card h4{
+    font-size:16px;
+    margin-bottom:8px;
+}
+
+.ramadan-card p{
+    font-size:18px;
+    font-weight:600;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media(max-width:500px){
+    .container{
+        padding:20px;
+    }
+    .header h1{
+        font-size:22px;
+    }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prayer Time</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Prayer Timings</h1>
+        <p>Today's Salah & Ramadan Schedule</p>
+    </div>
+
+    <!-- NEW INPUT ADDED -->
+    <div class="input-box">
+        <input type="text" placeholder="Enter your city name...">
+    </div>
+
+    <div class="prayer-list" style="display: none;">
+
+        <div class="prayer">
+            <h3>Fajr</h3>
+            <div class="time" id="fajar">5:10 AM</div>
+        </div>
+
+        <div class="prayer">
+            <h3>Dhuhr</h3>
+            <div class="time" id="zuhar">12:45 PM</div>
+        </div>
+
+        <div class="prayer">
+            <h3>Asr</h3>
+            <div class="time" id="asar">4:30 PM</div>
+        </div>
+
+        <div class="prayer">
+            <h3>Maghrib</h3>
+            <div class="time" id="maghrib">6:25 PM</div>
+        </div>
+
+        <div class="prayer">
+            <h3>Isha</h3>
+            <div class="time" id="ishaa">8:00 PM</div>
+        </div>
+
+    </div>
+
+    <div class="ramadan" style="display: none;">
+        <div class="ramadan-card">
+            <h4>Sehri</h4>
+            <p id="sehri">4:55 AM</p>
+        </div>
+
+        <div class="ramadan-card">
+            <h4>Iftar</h4>
+            <p id="iftar">6:25 PM</p>
+        </div>
+    </div>
+
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
